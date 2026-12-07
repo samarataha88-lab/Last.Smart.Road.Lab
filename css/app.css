@@ -1,0 +1,32 @@
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg,#e9f0f8 0%,#f6f8fc 320px) fixed;
+      color: #0f2447;
+    }
+    .eng-term {
+      font-family: 'JetBrains Mono', 'Inter', monospace;
+    }
+    .nav-scroll::-webkit-scrollbar {
+      height: 5px;
+    }
+    .nav-scroll::-webkit-scrollbar-thumb {
+      background: #a3c6ee;
+      border-radius: 9999px;
+    }
+    .tab-panel {
+      display: none;
+    }
+    .tab-panel.active {
+      display: block;
+      animation: fadeIn 0.22s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .print-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+    }
+  
